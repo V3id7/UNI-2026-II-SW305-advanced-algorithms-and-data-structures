@@ -212,6 +212,26 @@ static void unordered_set_example_2(std::unordered_set<std::string> us1) {
     print_buckets("us2 (after extract):", us2);
 }
 
+static void unordered_set_example_3(){
+    std::unordered_set<std::string> us3{
+            "Amazonas", "Ancash", "Apurimac", "Ayacucho", "Cajamarca", "Callao", "Cusco",
+            "Huancavelica", "Huanuco", "Ica", "Junin", "La Libertad", "Lambayeque", "Lima", "Loreto", "Madre de Dios", "Moquegua", "Pasco", "Piura", "Puno", "San Martin", "Tacna", "Tumbes", "Ucayali"
+    };
+
+    print_buckets( "us3 (initial values):", us3);
+
+    // remove strings
+    for (auto it = us3.begin(); it != us3.end();) {
+        if ((*it)[0] == 'A') {
+            it = us3.erase(it);
+        } else {
+            ++it;
+        }
+    }
+
+    print_buckets( "us3 (after erase):", us3);
+
+}
 
 int main() {
 
@@ -222,6 +242,6 @@ int main() {
 
     // Build the set in example 1, then pass the returned set to example 2.
     unordered_set_example_2(unordered_set_example_1());
-
+    unordered_set_example_3();
     return 0;
 }

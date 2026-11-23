@@ -21,16 +21,17 @@ C++ is used as a tool to implement the concepts covered in the course.
 
 ## Current Contents
 
-| Folder             | Contents                                     |
-| ------------------ | -------------------------------------------- |
-| `01_BuildingBlocks` | Basic functions and utilities.               |
-| `02_Arrays`        | Examples using `std::array`.                  |
-| `03_Vectors`       | Examples using `std::vector`.                 |
-| `04_Deques`        | Examples using `std::deque`.                  |
-| `05_Lists`         | Examples using `std::list`.                   |
-| `06_Sets`          | Examples using `std::set` and `std::multiset`. |
-| `07_Maps`          | Examples using `std::map` and `std::multimap`. |
-| `08_Unordered_Set` | Examples using `std::unordered_set`.          |
+| Folder                  | Contents                                     |
+| ----------------------- | -------------------------------------------- |
+| `01_BuildingBlocks`      | Basic functions and utilities.               |
+| `02_Arrays`              | Examples using `std::array`.                  |
+| `03_Vectors`             | Examples using `std::vector`.                 |
+| `04_Deques`              | Examples using `std::deque`.                  |
+| `05_Lists`               | Examples using `std::list`.                   |
+| `06_Sets`                | Examples using `std::set` and `std::multiset`. |
+| `07_Maps`                | Examples using `std::map` and `std::multimap`. |
+| `08_Unordered_Set`       | Examples using `std::unordered_set`.          |
+| `09_sorting_algorithms`  | Bubble sort and merge sort implementations.  |
 
 The repository will be updated as the course progresses.
 

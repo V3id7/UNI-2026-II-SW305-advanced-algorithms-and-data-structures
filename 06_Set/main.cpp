@@ -1,8 +1,8 @@
 #include <iostream>
-#include <set>
 #include "../01_BuildingBlocks/Helpers.h"
 #include <format>
 #include <string>
+#include <set>
 
 
 // Explore set construction and insertion.
@@ -31,8 +31,8 @@ static void set_example_1(){
     print_resume("s1 (initial values):");
 
 
-    // insert() returns an iterator and a boolean indicating whether insertion occurred.
-    // If the value already exists, the iterator points to that existing value.
+    // insert() returns an iterator(p.first) and a boolean indicating whether insertion occurred(p.second).
+    // If the value already exists, the iterator(p.first) points to that existing value.
     std::cout << "\n--- Inserting values with insert() ---" << std::endl;
     std::cout << "Each result shows (value, insertion succeeded)." << std::endl;
 
