@@ -1,0 +1,3 @@
+project(10_Dynamic_programming)
+
+add_executable(10_Dynamic_programming main.cpp)
